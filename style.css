@@ -9,7 +9,7 @@ a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
 a:hover{color:#aaa}
 header{width:100%;max-width:980px;margin:0 auto;height:108px;position:relative}
 .marca{position:absolute;left:11px;top:24px}.marca img{width:82px;display:block}
-nav{position:absolute;left:290px;top:51px;display:flex;gap:53px;font-weight:300}
+nav{position:absolute;left:290px;top:51px;display:flex;gap:53px;font-weight:200;font-size:14.7px}
 nav a[aria-current]{color:#aaa}
 .ig{position:absolute;right:22px;top:44px}.ig img{width:20px;display:block}
 main{flex:1}
